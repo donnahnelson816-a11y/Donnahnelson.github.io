@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The personal website of Donnah Nelson — adventures, creativity and YouTube videos.">
+<title>Donnah Nelson | Personal Website</title>
+<style>
+:root{--bg:#090909;--panel:#141414;--gold:#d7b46a;--gold2:#f1d99c;--white:#f7f4ed;--muted:#b9b5ac}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(9,9,9,.94);backdrop-filter:blur(12px);border-bottom:1px solid #2b261b}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:Georgia,serif;letter-spacing:2px;font-size:19px}.brand span{color:var(--gold)}
+nav{display:flex;gap:23px;flex-wrap:wrap;font-size:13px;color:#ddd}nav a:hover,.text-link:hover{color:var(--gold)}
+.hero{min-height:640px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 42%,#5a4523 0%,#241d12 22%,#10100f 52%,#090909 78%)}
+.hero:after{content:"";position:absolute;right:8%;top:13%;width:min(38vw,430px);height:min(38vw,430px);border:1px solid rgba(215,180,106,.55);border-radius:50%;box-shadow:0 0 0 24px rgba(215,180,106,.035),0 0 0 48px rgba(215,180,106,.025)}
+.hero-content{position:relative;z-index:1;max-width:690px;padding:90px 0}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:4px;font-size:11px;font-weight:bold}
+h1{font:clamp(52px,9vw,102px)/.98 Georgia,serif;margin:22px 0;letter-spacing:-3px}h1 span{color:var(--gold);display:block;font-style:italic;font-weight:normal}
+.lead{font-size:18px;color:#d1cdc4;max-width:520px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-block;padding:13px 22px;border:1px solid var(--gold);font-size:12px;letter-spacing:1.4px;text-transform:uppercase;transition:.2s}.btn.primary{background:var(--gold);color:#111}.btn:hover{background:var(--gold2);color:#111}
+section{padding:88px 0}.section-head{margin-bottom:35px}.section-head .eyebrow{margin-bottom:10px}h2{font:clamp(34px,5vw,52px)/1.1 Georgia,serif;margin:0}.section-head p{color:var(--muted);max-width:600px}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.about-copy p{color:#c8c4bb}.quote{border-left:2px solid var(--gold);padding:14px 0 14px 22px;color:var(--gold2);font:italic 22px Georgia,serif}
+.visual-card{min-height:350px;border:1px solid #4b3a1c;background:linear-gradient(145deg,#332817,#17130d 55%,#080808);display:flex;align-items:end;padding:26px;position:relative;overflow:hidden}.visual-card:before{content:"";position:absolute;width:240px;height:240px;border:1px solid rgba(215,180,106,.55);border-radius:50%;right:-35px;top:-45px}.visual-card:after{content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(215,180,106,.25);border-radius:50%;right:10px;top:0}.visual-card strong{font:30px Georgia,serif;position:relative;z-index:1}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid #29251d;min-height:220px;padding:25px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:var(--gold)}.number{font:italic 34px Georgia,serif;color:var(--gold)}.card h3{font:24px Georgia,serif;margin:13px 0 7px}.card p{color:var(--muted);font-size:14px;margin:0}
+.youtube{background:linear-gradient(110deg,#17130d,#0d0d0d 65%);border-top:1px solid #302718;border-bottom:1px solid #302718}.yt-box{display:flex;align-items:center;justify-content:space-between;gap:35px}.yt-box p{color:var(--muted);max-width:570px}.yt-mark{width:100px;height:70px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-size:30px;flex:none}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:14px}.gallery-item{min-height:210px;border:1px solid #40331d;background:linear-gradient(135deg,#3c2e19,#17130d 60%,#090909);display:flex;align-items:end;padding:18px;color:var(--gold2);font:italic 20px Georgia,serif}.gallery-item:first-child{min-height:290px}.gallery-item:nth-child(2){background:linear-gradient(145deg,#29291e,#111)}.gallery-item:nth-child(3){background:linear-gradient(145deg,#40301d,#12100d)}
+.contact{background:#111}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.contact-inner p{color:var(--muted);max-width:560px}
+footer{padding:25px 0;border-top:1px solid #29251d;color:#928d82;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.nav{padding:15px 0;align-items:flex-start;flex-direction:column}.hero{min-height:570px}.hero:after{right:-20%;top:25%;width:75vw;height:75vw;opacity:.65}.about-grid{grid-template-columns:1fr;gap:25px}.cards{grid-template-columns:1fr}.yt-box,.contact-inner{align-items:flex-start;flex-direction:column}.gallery{grid-template-columns:1fr 1fr}.gallery-item:first-child{grid-column:1/-1}.gallery-item{min-height:170px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">DONNAH <span>NELSON</span></a>
+  <nav aria-label="Main navigation"><a href="#about">About</a><a href="#adventures">Adventures</a><a href="#youtube">YouTube</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-content">
+  <div class="eyebrow">Personal brand · Explorer · Creator</div>
+  <h1>Donnah <span>Nelson.</span></h1>
+  <p class="lead">A little space on the internet to share my journey, discover new places, celebrate creativity and inspire others to explore.</p>
+  <div class="actions"><a class="btn primary" href="#adventures">Explore my world</a><a class="btn" href="https://www.youtube.com/@DonnahNelson" target="_blank" rel="noopener">Visit my YouTube</a></div>
+</div></div></section>
+
+<section id="about"><div class="wrap about-grid">
+  <div class="about-copy"><div class="section-head"><div class="eyebrow">A little about me</div><h2>Curious by nature.<br><span style="color:var(--gold);font-style:italic">Always exploring.</span></h2></div>
+  <p>Hello and welcome! I'm Donnah Nelson, a content creator who enjoys adventures, exploring and sharing personal experiences. This website is where I bring my interests together and connect with people who enjoy discovering the world.</p>
+  <p>From everyday moments to new destinations, I believe every experience has a story worth sharing. Thank you for being part of my journey.</p>
+  <div class="quote">“Every journey begins with the courage to explore.”</div></div>
+  <div class="visual-card"><strong>My story is still unfolding.</strong></div>
+</div></section>
+
+<section id="adventures"><div class="wrap"><div class="section-head"><div class="eyebrow">Discover with me</div><h2>Adventures & interests</h2><p>Stories, places and moments that make life an adventure. More updates and travel stories will be added here.</p></div>
+<div class="cards">
+  <article class="card"><div class="number">01</div><h3>Explore</h3><p>Discovering beautiful places, local destinations and new experiences.</p></article>
+  <article class="card"><div class="number">02</div><h3>Adventure</h3><p>Sharing the moments, memories and lessons gathered along the way.</p></article>
+  <article class="card"><div class="number">03</div><h3>Create</h3><p>Capturing stories through videos, photography and personal vlogs.</p></article>
+</div></div></section>
+
+<section class="youtube" id="youtube"><div class="wrap yt-box"><div><div class="eyebrow">Watch, follow & connect</div><h2>Come along on YouTube.</h2><p>Join me for adventures, exploring and personal vlogs. Subscribe to follow the journey and see new videos as they arrive.</p><a class="btn primary" href="https://www.youtube.com/@DonnahNelson" target="_blank" rel="noopener">Visit @DonnahNelson</a></div><div class="yt-mark" aria-hidden="true">▶</div></div></section>
+
+<section id="gallery"><div class="wrap"><div class="section-head"><div class="eyebrow">Memories in the making</div><h2>My gallery</h2><p>A space for travel photographs, videos and favourite moments. Replace these sample panels with your own pictures whenever you're ready.</p></div>
+<div class="gallery"><div class="gallery-item">Places to discover</div><div class="gallery-item">Little moments</div><div class="gallery-item">New memories</div></div></div></section>
+
+<section class="contact" id="contact"><div class="wrap contact-inner"><div><div class="eyebrow">Let's connect</div><h2>Stay in touch.</h2><p>Thank you for visiting my website. Follow my YouTube channel to keep up with my latest adventures and videos.</p></div><a class="btn primary" href="https://www.youtube.com/@DonnahNelson" target="_blank" rel="noopener">Connect on YouTube</a></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year">2027</span> Donnah Nelson. All rights reserved.</span><span>Made with purpose · Papua New Guinea</span></div></footer>
+</body></html>
